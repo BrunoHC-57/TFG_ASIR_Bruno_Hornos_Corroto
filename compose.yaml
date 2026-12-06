@@ -58,5 +58,10 @@ services:
 
 volumes:
   influxdb_data:
+    name: smartfactory_definitivo_influxdb_data
+
   influxdb_config:
+    name: smartfactory_definitivo_influxdb_config
+
   grafana_data:
+    name: smartfactory_definitivo_grafana_data
