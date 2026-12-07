@@ -56,6 +56,20 @@ services:
       - mosquitto
     restart: unless-stopped
 
+  web:
+    build: ./web
+    container_name: smartfactory-web
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    environment:
+      MQTT_HOST: mosquitto
+      PYTHONUNBUFFERED: "1"
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
 volumes:
   influxdb_data:
     name: smartfactory_definitivo_influxdb_data
@@ -65,3 +79,4 @@ volumes:
 
   grafana_data:
     name: smartfactory_definitivo_grafana_data
+
