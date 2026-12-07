@@ -182,3 +182,13 @@ La implementación de OPNsense ha permitido establecer una infraestructura segme
 Las pruebas realizadas demuestran que los dispositivos de Producción pueden comunicarse mediante MQTT autenticado, mientras que los servicios administrativos comprobados permanecen inaccesibles desde dicha red.
 
 La incorporación de copias de seguridad cifradas, verificaciones de integridad y mecanismos de autenticación mejora la seguridad y la capacidad de recuperación de SmartFactory.
+
+## Ampliacion: acceso a SmartFactory Web
+
+Se incorpora una regla en LAN para permitir conexiones TCP desde el alias VM_ADMIN hacia 192.168.20.10 por el puerto 5000.
+
+La regla se situa antes del bloqueo general hacia la red de servicios.
+
+Se ha comprobado el acceso desde VM-ADMIN.
+
+La revision visual de las reglas de produccion no muestra autorizaciones para el puerto 5000. No se ha realizado una prueba directa de bloqueo desde dicha red.

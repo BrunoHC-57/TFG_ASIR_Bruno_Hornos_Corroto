@@ -126,3 +126,20 @@ También se han realizado pruebas de recuperación de InfluxDB y comprobaciones 
 Infraestructura de monitorización industrial implementada y validada mediante pruebas funcionales.
 
 Proyecto desarrollado con fines académicos para el ciclo de Administración de Sistemas Informáticos en Red (ASIR).
+## Aplicacion web y control remoto
+
+SmartFactory incorpora una aplicacion web propia desarrollada con Flask y desplegada mediante Docker.
+
+- Visualizacion del estado de las maquinas.
+- Deteccion automatica de incidencias.
+- Visualizacion de temperatura, velocidad y horas de funcionamiento.
+- Reinicio individual de las maquinas simuladas mediante MQTT.
+- Actualizacion de la telemetria tras la recuperacion.
+- Integracion con InfluxDB y Grafana.
+
+Acceso desde VM-ADMIN:
+http://192.168.20.10:5000
+
+El sistema dispone de seis contenedores Docker.
+
+La aplicacion no incluye inventario de repuestos, autenticacion propia, HTTPS ni historial persistente de incidencias.

@@ -121,3 +121,14 @@ SmartFactory dispone de mecanismos de respaldo que permiten proteger sus datos h
 Las pruebas realizadas demuestran la viabilidad de la recuperación de InfluxDB y la persistencia de los datos tras el reinicio del servidor.
 
 La estrategia implementada constituye una base para mejorar la continuidad del servicio y reducir el impacto de posibles fallos de la infraestructura.
+## Actualizacion de la copia de OPNsense
+
+Fecha: 07/12/2026.
+
+Tras incorporar la regla de acceso a SmartFactory Web se exporta una nueva configuracion cifrada del firewall.
+
+Archivo: config-OPNsense.internal-20261207194205.xml
+
+Se conserva junto a la copia anterior en VM-ADMIN. Ambas copias superan la comprobacion SHA256.
+
+La nueva copia no se ha transferido a Windows debido a la retirada de la carpeta compartida. No se ha realizado una prueba de restauracion.

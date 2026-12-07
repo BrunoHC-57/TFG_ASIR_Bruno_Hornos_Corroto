@@ -99,3 +99,21 @@ Las pruebas realizadas permiten validar el funcionamiento integrado de la infrae
 El sistema permite simular maquinaria industrial, transmitir telemetría mediante MQTT, almacenar datos en InfluxDB, visualizar métricas mediante Grafana y detectar automáticamente condiciones anómalas.
 
 Los resultados obtenidos demuestran la viabilidad de la infraestructura desarrollada como plataforma de monitorización industrial.
+## Pruebas de la aplicacion web
+
+Fecha: 07/12/2026.
+
+| Prueba | Resultado |
+|---|---|
+| Construccion del contenedor web | Correcto |
+| Ejecucion de seis contenedores | Correcto |
+| Respuesta HTTP local | 200 OK |
+| Acceso desde VM-ADMIN | Correcto |
+| Visualizacion de dos maquinas | Correcto |
+| Deteccion de sobrecalentamiento | Correcto |
+| Reinicio remoto mediante MQTT | Correcto |
+| Actualizacion del estado web | Correcto |
+| Recuperacion de temperatura y velocidad en Grafana | Correcto |
+| Bloqueo del puerto 5000 desde produccion | Pendiente de prueba directa |
+
+Las pruebas permiten verificar el ciclo de deteccion de averias y recuperacion remota de la maquinaria simulada.

@@ -54,3 +54,21 @@ OPNsense actuará como puerta de enlace y punto de control del tráfico entre la
 - La cuenta root tiene una contraseña personalizada.
 - El servicio DHCP de las redes internas se configurará según las necesidades del laboratorio.
 - Las políticas de comunicación entre zonas deberán definirse y verificarse antes de considerar segura la segmentación.
+
+## Servicio web de control remoto
+
+- Contenedor: smartfactory-web.
+- Tecnologia: Python y Flask.
+- Ubicacion: VM-SERVICIOS.
+- Direccion IP: 192.168.20.10.
+- Puerto TCP: 5000.
+- Comunicacion interna con Mosquitto mediante MQTT.
+- Acceso administrativo desde VM-ADMIN.
+
+Flujo de control:
+
+VM-ADMIN -> Aplicacion web -> Mosquitto -> Simulador
+
+Flujo de monitorizacion:
+
+Simulador -> Mosquitto -> Receptor -> InfluxDB -> Grafana
